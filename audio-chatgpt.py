@@ -346,7 +346,7 @@ class t2s_VISinger:
         print("Initializing VISingere to %s" % device)
         tag = 'AQuarterMile/opencpop_visinger1'
         self.model = SingingGenerate.from_pretrained(
-            model_tag=str_or_none(tag),
+            model_tag=tag,
             device=device,
         )
         phn_dur = [[0.        , 0.219     ],
